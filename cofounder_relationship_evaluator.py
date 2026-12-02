@@ -23,7 +23,7 @@ def evaluate_likert_cofounders():
     }
     
     print("=" * 65)
-    print("      🚀 STARTUP CO-FOUNDER FINANCIAL COMPATIBILITY EVALUATOR 🚀")
+    print("     STARTUP CO-FOUNDER FINANCIAL COMPATIBILITY EVALUATOR     ")
     print("=" * 65)
     
     weighted_score = 0.0
@@ -34,7 +34,7 @@ def evaluate_likert_cofounders():
         print(f"\n📝 [Question {question_number}/10] {param}")
         print("How well do you and your co-founder agree on this aspect?")
         
-        # Display the 5 choices dynamically
+        
         for key, value in likert_scale.items():
             print(f"  {key}. {value['text'].title()}")
             
@@ -61,7 +61,7 @@ def evaluate_likert_cofounders():
     final_score = round(weighted_score, 2)
     
     print("\n" + "=" * 65)
-    print("                    📊 VENTURE COMPATIBILITY DIAGNOSIS                    ")
+    print("              VENTURE COMPATIBILITY DIAGNOSIS                    ")
     print("=" * 65)
     print(f"Calculated Co-Founder Financial Alignment: {final_score} / 10.0")
     
